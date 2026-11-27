@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[工作室名稱]｜室內設計作品集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap header">
+  <div class="logo">[工作室名稱]</div>
+  <nav>
+    <a href="#cases">作品</a>
+    <a href="#process">服務流程</a>
+    <a href="#reviews">屋主評價</a>
+    <a href="#book" class="btn-pill">預約丈量</a>
+  </nav>
+</header>
+
+<section class="wrap hero">
+  <div class="hero-text">
+    <p class="eyebrow">室內設計｜台北・新北</p>
+    <h1>每一案都公開坪數、預算與工期，<br>讓你在見面前就知道合不合適。</h1>
+    <p class="lead">[設計師一句話介紹：專長風格、年資、服務範圍]</p>
+    <div class="stats">
+      <div class="stat"><b>[N]</b><span>完工案例</span></div>
+      <div class="stat"><b>[N] 年</b><span>執業年資</span></div>
+      <div class="stat"><b>[N]</b><span>實名屋主評價</span></div>
+    </div>
+  </div>
+  <div class="hero-img ph">[代表作完工照]</div>
+</section>
+
+<section id="cases" class="band">
+  <div class="wrap">
+    <h2>作品案例</h2>
+    <p class="sub">依你的條件篩選，找出最接近的案例（以下為範例資料）</p>
+    <div class="filters" id="filters"></div>
+    <div class="cases" id="cases-grid"></div>
+  </div>
+</section>
+
+<section id="process" class="wrap section">
+  <h2>服務流程與付款節點</h2>
+  <p class="sub">每個階段做什麼、何時付款，事先講清楚</p>
+  <div class="steps" id="steps"></div>
+</section>
+
+<section id="reviews" class="band">
+  <div class="wrap">
+    <h2>屋主評價</h2>
+    <p class="sub">由屋主透過專屬連結留下，設計師無法修改</p>
+    <div class="reviews" id="reviews-grid"></div>
+  </div>
+</section>
+
+<section id="book" class="wrap section book">
+  <div class="book-text">
+    <h2>預約免費丈量</h2>
+    <p class="lead">填寫基本條件，設計師會在 [N] 個工作天內聯繫，並附上相近案例與初步預算區間。</p>
+  </div>
+  <form class="form" onsubmit="event.preventDefault(); alert('原型階段：尚未串接後端');">
+    <label>姓名<input type="text" required></label>
+    <label>電話<input type="tel" required></label>
+    <label>坪數<input type="text" placeholder="例：30"></label>
+    <label>預算
+      <select><option>150 萬以下</option><option>150–300 萬</option><option>300–500 萬</option><option>500 萬以上</option></select>
+    </label>
+    <label class="full">需求說明<textarea rows="3"></textarea></label>
+    <button type="submit" class="full">送出預約</button>
+  </form>
+</section>
+
+<footer>[工作室名稱]・[地址]・[電話]・[LINE ID]</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
