@@ -31,13 +31,14 @@
       <div class="stat"><b>[N]</b><span>實名屋主評價</span></div>
     </div>
   </div>
-  <div class="hero-img ph">[代表作完工照]</div>
+  <img class="hero-img" src="images/case-a-1.webp" alt="代表作：大理石紋中島連著客廳的輕奢宅">
+
 </section>
 
 <section id="cases" class="band">
   <div class="wrap">
     <h2>作品案例</h2>
-    <p class="sub">依你的條件篩選，找出最接近的案例（以下為範例資料）</p>
+    <p class="sub">依你的條件篩選，找出最接近的案例；點照片看完整相簿（照片為實際完工照，坪數與預算為範例數字）</p>
     <div class="filters" id="filters"></div>
     <div class="cases" id="cases-grid"></div>
   </div>
@@ -75,6 +76,16 @@
 </section>
 
 <footer>[工作室名稱]・[地址]・[電話]・[LINE ID]</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="案例相簿">
+  <button type="button" class="lb-close" aria-label="關閉">×</button>
+  <button type="button" class="lb-prev" aria-label="上一張">‹</button>
+  <figure>
+    <img src="" alt="">
+    <figcaption><span class="lb-caption"></span><span class="lb-count"></span></figcaption>
+  </figure>
+  <button type="button" class="lb-next" aria-label="下一張">›</button>
+</dialog>
 
 <script src="data.js"></script>
 <script src="app.js"></script>

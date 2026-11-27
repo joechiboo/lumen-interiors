@@ -1,11 +1,26 @@
-// 範例資料：之後換成真實案例，或改由後端 / JSON 載入
+// 照片為實際完工照（images/，WebP，-sm 為卡片縮圖）；坪數、預算等數字仍是範例，之後換成真實資料或改由 JSON 載入
+// cover：卡片封面用第幾張（從 0 起算）
 const CASES = [
-  { title: '大安區老屋翻新', style: '北歐', size: '32 坪', age: '35 年', budget: '280 萬', period: '4 個月', logs: 18, bg: '#D8CFC1' },
-  { title: '文山區透天別墅', style: '現代', size: '58 坪', age: '22 年', budget: '520 萬', period: '6 個月', logs: 26, bg: '#C9C2B6' },
-  { title: '中和新成屋', style: '日式', size: '25 坪', age: '新屋', budget: '160 萬', period: '2.5 個月', logs: 11, bg: '#D3D6C8' },
-  { title: '信義區小宅', style: '現代', size: '18 坪', age: '12 年', budget: '120 萬', period: '2 個月', logs: 9, bg: '#CBC5BC' },
-  { title: '新店電梯大樓', style: '北歐', size: '40 坪', age: '8 年', budget: '310 萬', period: '3.5 個月', logs: 15, bg: '#DCD4C7' },
-  { title: '永和三代同堂', style: '日式', size: '45 坪', age: '28 年', budget: '380 萬', period: '5 個月', logs: 21, bg: '#CED2C3' }
+  {
+    title: '霧藍廚房的輕奢宅', style: '輕奢', size: '32 坪', age: '35 年', budget: '280 萬', period: '4 個月', logs: 18,
+    cover: 1,
+    photos: [
+      { src: 'images/case-a-1', caption: '客餐廳：大理石紋中島連著客廳，格柵電視牆兼作玄關隔屏' },
+      { src: 'images/case-a-2', caption: '開放式廚房與人字拼地板' },
+      { src: 'images/case-a-3', caption: '霧藍色線板廚具搭配吧台與吊燈' },
+      { src: 'images/case-a-4', caption: '陽台：調光簾與木棧板，角落做成休憩區' }
+    ]
+  },
+  {
+    title: '灰階木質的現代宅', style: '現代', size: '40 坪', age: '8 年', budget: '310 萬', period: '3.5 個月', logs: 15,
+    cover: 0,
+    photos: [
+      { src: 'images/case-b-1', caption: '客廳：深色木紋電視牆整合收納，線型出風口藏在天花板' },
+      { src: 'images/case-b-2', caption: '玄關：六角磚落塵區與木紋包覆的圓柱' },
+      { src: 'images/case-b-3', caption: '走道串起餐廳，黑玻璃展示櫃收納杯具' },
+      { src: 'images/case-b-4', caption: '玻璃拉門讓廚房光線進到客廳' }
+    ]
+  }
 ];
 
 const STEPS = [

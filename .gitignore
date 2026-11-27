@@ -8,3 +8,10 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 *.log
+
+# 照片原圖不進版控（壓縮後的 WebP 放 images/）
+*.jpg
+*.jpeg
+*.png
+*.heic
+!images/**
